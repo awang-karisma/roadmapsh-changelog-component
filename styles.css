@@ -1,0 +1,79 @@
+/* #region container */
+html {
+  max-width: 1366px;
+  margin: auto;
+}
+
+body .container {
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  color: gray;
+  font-weight: 400;
+  font-size: medium;
+}
+
+/* #region container.timeline */
+body .container .timeline {
+  margin: auto;
+  width: fit-content;
+  text-align: left;
+  padding: 0 4rem 0 8rem;
+}
+
+body .container .timeline ul {
+  /* Timeline line (duh!) */
+  border-left: 2px solid #000;
+  list-style: none;
+  padding: 1rem 2rem;
+}
+
+body .container .timeline li {
+  position: relative;
+  margin: 2rem 0;
+}
+
+body .container .timeline li>span:before {
+  /* Bullet points */
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 0.2rem solid #000;
+  position: absolute;
+  background: #000;
+  left: -2.5rem;
+  top: 0.2rem;
+}
+
+/* body .container .timeline li > .number {
+  height: 100%;
+} */
+body .container .timeline li>.number>span {
+  /* Timeline date */
+  position: absolute;
+  top: 0;
+  left: -14rem;
+  width: 10rem;
+  text-align: right;
+  color: gray;
+}
+
+/* #endregion */
+/* #region container.control */
+.container .control button {
+  background-color: #000;
+  border: 0;
+  color: #fff;
+  border-radius: 0.8rem;
+  padding: 1rem 2rem;
+  cursor: pointer;
+}
+
+/* #endregion */
+/* #endregion */
